@@ -1,0 +1,42 @@
+.controls {
+  display: flex;
+  gap: 16px;
+}
+
+.control-btn {
+  padding: 14px 36px;
+  border: none;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.15s, opacity 0.15s;
+}
+
+.control-btn:hover {
+  transform: scale(1.05);
+}
+
+.control-btn:active {
+  transform: scale(0.98);
+}
+
+.control-btn.start {
+  background: #e74c3c;
+  color: #fff;
+}
+
+.control-btn.pause {
+  background: #f39c12;
+  color: #fff;
+}
+
+.control-btn.reset {
+  background: rgba(255, 255, 255, 0.1);
+  color: #888;
+}
+
+.control-btn.reset:hover {
+  background: rgba(255, 255, 255, 0.15);
+  color: #aaa;
+}
